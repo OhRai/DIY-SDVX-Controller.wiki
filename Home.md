@@ -16,5 +16,15 @@ Parts that were used:
 * Wires 
 * Male Micro-USB to Female USB-C Adapter
 * USB-C Cable
- 
+* M3x5 Screw
+* Vinyl Skin 
+
+### **Assembly**
+To assemble the controller, I had to use a glue gun to keep the key switches in place, so when I solder and put on the keycaps, they won't fall out. Other than that, the rest is very simple and it is a matter of just soldering all the pins to the Arduino in the correct order. 
+
+Pinout: 
+* 
+
+
+After everything is glued in and soldered, I put on the vinyl skin that was printed so the controller would look nice. With this being added, I can now put on the rest of the parts, which include the keycaps and the volume knobs. To finish, I put in the Micro-USB to USB-C adapter in and the controller is now complete. 
 
