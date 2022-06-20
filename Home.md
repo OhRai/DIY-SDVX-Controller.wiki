@@ -23,6 +23,8 @@ Parts that were used:
 To assemble the controller, I had to use a glue gun to keep the key switches in place, so when I solder and put on the keycaps, they won't fall out. Other than that, the rest is very simple and it is a matter of just soldering all the pins to the Arduino in the correct order. 
 
 Pinout: 
+![image](https://user-images.githubusercontent.com/67884995/174512733-320b3090-c7c9-4b96-a728-2ff57a1596a4.png)
+
 * 
 
 
