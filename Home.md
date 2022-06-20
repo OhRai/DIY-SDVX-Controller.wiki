@@ -39,3 +39,5 @@ Pinout:
 
 After everything is glued in and soldered, I put on the vinyl skin that was printed so the controller would look nice. With this being added, I can now put on the rest of the parts, which include the keycaps and the volume knobs. To finish, I put in the Micro-USB to USB-C adapter in and the controller is now complete. 
 
+### **Firmware**
+[speedypotato](https://github.com/speedypotato)
