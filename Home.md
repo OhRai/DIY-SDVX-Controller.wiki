@@ -25,8 +25,17 @@ To assemble the controller, I had to use a glue gun to keep the key switches in 
 Pinout: 
 ![image](https://user-images.githubusercontent.com/67884995/174512733-320b3090-c7c9-4b96-a728-2ff57a1596a4.png)
 
-* 
-
+* RXI - VOL_R A
+* TXO - VOL_R B
+* 2 - VOL-L A
+* 3 - VOL-L B 
+* 4 - BT_ST
+* 5 - BT_A
+* 6 - BT_B
+* 7 - BT_C
+* 8 - BT_D
+* 9 - FX_L
+* 10 - FX_R
 
 After everything is glued in and soldered, I put on the vinyl skin that was printed so the controller would look nice. With this being added, I can now put on the rest of the parts, which include the keycaps and the volume knobs. To finish, I put in the Micro-USB to USB-C adapter in and the controller is now complete. 
 
